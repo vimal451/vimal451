@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=PLAYER+1%3A+VIMAL+K.+THOMAS;SOFTWARE+ENGINEER+%7C+3+YEARS+XP;JAVA+%C2%B7+SPRING+BOOT+%C2%B7+REACT;INSERT+COIN+TO+CONTINUE..." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=PLAYER+1%3A+VIMAL+K+THOMAS;SOFTWARE+ENGINEER+%7C+3+YEARS+XP;JAVA+%C2%B7+SPRING+BOOT+%C2%B7+REACT;INSERT+COIN+TO+CONTINUE..." alt="Typing intro" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 ### 🕹️ PLAYER STATS
 
-- 👨‍💻 **Name:** Vimal K. Thomas
+- 👨‍💻 **Name:** Vimal K Thomas
 - 🎮 **Class:** Software Engineer — 3 years of experience
 - 🎓 **Origin story:** B.Tech in Electronics & Communication Engineering (ECE)
 - ⚔️ **Main build:** Java back-end (Spring Boot microservices) + React front-end
