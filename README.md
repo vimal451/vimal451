@@ -2,12 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=PLAYER+1%3A+VIMAL451;INSERT+COIN+TO+CONTINUE...;BUILDING+PROJECTS+LEVEL+BY+LEVEL" alt="Typing intro" />
 
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=vimal451&color=yellow&style=flat-square&label=VISITORS)
-![Followers](https://img.shields.io/github/followers/vimal451?style=flat-square&color=1E90FF&label=FOLLOWERS)
-![Stars](https://img.shields.io/github/stars/vimal451?style=flat-square&color=FF4500&label=STARS)
-
 </div>
 
 ---
@@ -42,16 +36,6 @@
 | 02 | [**Shield-Share**](https://github.com/vimal451/Shield-Share) | Secure file sharing | HTML |
 | 03 | [**Haven**](https://github.com/vimal451/Haven) | _short description_ | JavaScript |
 | ?? | **Next level loading…** | New projects coming soon | 🔒 |
-
----
-
-### 📊 HIGH SCORES
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=vimal451&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FF4500&currStreakLabel=FFD700" />
-
-</div>
 
 ---
 
