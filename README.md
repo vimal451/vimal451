@@ -25,7 +25,6 @@
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
 </p>
 
@@ -52,7 +51,7 @@
 | Level | Project | What it does | Stack |
 |:-:|---|---|---|
 | 01 | [**Shield-Share**](https://github.com/vimal451/Shield-Share) | Secure SFTP file-transfer platform built as microservices: service discovery, API gateway, JWT auth, user/admin services, transfer routes and stats, plus a dashboard. _(Team project)_ | Spring Boot · Spring Cloud · MySQL · React |
-| 02 | [**Ai-Chatbot**](https://github.com/vimal451/Ai-Chatbot) | REST API for an AI chatbot: send a prompt, get a reply, with Swagger/OpenAPI docs | Java · Spring Boot |
+| 02 | [**Ai-Chatbot**](https://github.com/vimal451/Ai-Chatbot) | REST API for an AI chatbot: send a prompt, get a reply from the OpenAI API | Java · Spring Boot · OpenAI |
 | 03 | [**Haven**](https://github.com/vimal451/Haven) | Resort & lodging platform: guests search stays, service providers list their resorts and lodgings | React · Firebase |
 | ?? | **Next level loading…** | New projects coming soon | 🔒 |
 
@@ -61,7 +60,7 @@
 ### 🗺️ QUEST LOG
 
 - [x] Build a microservices platform with gateway, discovery and JWT auth
-- [x] Ship a Spring Boot REST API with OpenAPI docs
+- [x] Ship a Spring Boot REST API that integrates an AI model
 - [x] Build a React + Firebase web app with role-based home screens
 - [ ] Deploy a project live to the cloud
 - [ ] Add a full-stack project with CI/CD and tests
