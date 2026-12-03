@@ -49,11 +49,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vimal451&show_icons=true&theme=radical&hide_border=true&bg_color=000000&title_color=FFD700&icon_color=1E90FF&text_color=FFFFFF" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vimal451&layout=compact&theme=radical&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=vimal451&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FF4500&currStreakLabel=FFD700" />
 
 </div>
