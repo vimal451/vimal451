@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=PLAYER+1%3A+VIMAL451;INSERT+COIN+TO+CONTINUE...;BUILDING+PROJECTS+LEVEL+BY+LEVEL" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=PLAYER+1%3A+VIMAL+K.+THOMAS;INSERT+COIN+TO+CONTINUE...;BUILDING+PROJECTS+LEVEL+BY+LEVEL" alt="Typing intro" />
 
 </div>
 
@@ -8,10 +8,12 @@
 
 ### 🕹️ PLAYER STATS
 
-- 🎮 **Class:** Developer — Java · JavaScript · HTML/CSS
+- 👨‍💻 **Name:** Vimal K. Thomas
+- 🎮 **Class:** Software Engineer — 3 years of experience
+- 🎓 **Origin story:** B.Tech in Electronics & Communication Engineering (ECE)
+- 🧰 **Main weapons:** Java · JavaScript · HTML/CSS
 - 🍒 **Current level:** building and shipping new projects, one level at a time
 - ⚡ **Power-ups I'm collecting:** AI apps, secure file sharing, full-stack web
-- 📫 **Reach me:** _add your email / LinkedIn here_
 
 ---
 
